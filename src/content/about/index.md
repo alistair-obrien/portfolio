@@ -2,7 +2,7 @@
 title: About Me
 photo: '@assets/about/photo.png'
 ---
-I am a senior C# tools and automation engineer based in Osaka, focused on full-stack internal tools, production automation, and workflow improvements that make complex projects easier to ship.
+I am a senior systems, tools and automation engineer based in Osaka, focused on full-stack internal tools, production automation, and workflow improvements that make complex projects easier to ship.
 
 Most of my experience is in shipped games and interactive products, building core system architecture, content creation tooling, build workflows, localization pipelines, and debug systems across multiple game engines and full-stack web projects. I enjoy reducing friction for cross-disciplinary teams so they can build, test, and ship with higher quality and faster iteration.
 
